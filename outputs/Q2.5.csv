@@ -1,0 +1,3 @@
+contact,clients,calls,deposits,conversion_pct,ci95_low_pct,ci95_high_pct,yield_per_call_pct,calls_per_deposit
+cellular,26144,62877,3853,14.74,14.31,15.17,6.13,16.3
+telephone,15044,42877,787,5.23,4.89,5.6,1.84,54.5

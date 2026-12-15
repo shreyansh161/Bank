@@ -1,0 +1,13 @@
+call_k,conv_k_pct,conv_next_pct,next_vs_this
+1,5.58,5.14,intervals overlap
+2,5.14,4.42,next call significantly lower
+3,4.42,3.26,next call significantly lower
+4,3.26,2.41,next call significantly lower
+5,2.41,2.22,intervals overlap
+6,2.22,1.58,intervals overlap
+7,1.58,0.96,intervals overlap
+8,0.96,1.23,intervals overlap
+9,1.23,1.1,intervals overlap
+10,1.1,1.38,intervals overlap
+11,1.38,0.43,intervals overlap
+12,0.43,,intervals overlap

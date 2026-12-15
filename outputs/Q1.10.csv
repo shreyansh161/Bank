@@ -1,0 +1,5 @@
+pdays_group,earlier_contacts,poutcome,n_rows,deposits,conversion_pct
+pdays<999,previous>0,failure,142,73,51.41
+pdays<999,previous>0,success,1373,894,65.11
+pdays=999,previous=0,nonexistent,35563,3141,8.83
+pdays=999,previous>0,failure,4110,532,12.94

@@ -1,0 +1,7 @@
+field,unknown_rows,unknown_pct,conv_when_unknown_pct,conv_when_known_pct
+credit_default,8597,20.87,5.15,12.88
+education,1731,4.2,14.5,11.12
+housing,990,2.4,10.81,11.28
+loan,990,2.4,10.81,11.28
+job,330,0.8,11.21,11.27
+marital,80,0.19,15,11.26

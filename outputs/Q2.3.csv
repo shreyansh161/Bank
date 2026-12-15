@@ -1,0 +1,9 @@
+attempt_band,deposits_won,calls_made,yield_per_call_pct,calls_per_deposit
+call 1,2300,41188,5.58,17.9
+call 2,1211,23546,5.14,19.4
+call 3,574,12976,4.42,22.6
+call 4,249,7635,3.26,30.7
+call 5,120,4984,2.41,41.5
+calls 6-10,159,10039,1.58,63.1
+calls 11-20,26,4314,0.6,165.9
+calls 21+,1,1072,0.09,1072

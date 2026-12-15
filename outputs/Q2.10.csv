@@ -1,0 +1,17 @@
+contact,attempt_no,clients_reaching_k,deposits_won_on_call_k,marginal_conv_pct
+cellular,1,26144,1948,7.45
+cellular,2,14385,1020,7.09
+cellular,3,7708,465,6.03
+cellular,4,4404,202,4.59
+cellular,5,2820,99,3.51
+cellular,6,1822,51,2.8
+cellular,7,1245,28,2.25
+cellular,8,886,10,1.13
+telephone,1,15044,352,2.34
+telephone,2,9161,191,2.08
+telephone,3,5268,109,2.07
+telephone,4,3231,47,1.45
+telephone,5,2164,21,0.97
+telephone,6,1563,24,1.54
+telephone,7,1161,10,0.86
+telephone,8,891,7,0.79

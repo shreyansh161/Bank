@@ -1,0 +1,9 @@
+break_even_pct,deposit_worth_this_many_calls,cutoff_first_drop,cutoff_ci_confident
+1,100,7,
+2,50,6,7
+3,33.3,4,4
+4,25,3,3
+4.39,22.8,3,3
+5,20,2,2
+7.5,13.3,0,0
+10,10,0,0

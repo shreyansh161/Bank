@@ -1,0 +1,6 @@
+field,distinct_values,min_v,max_v,mean_v
+emp_var_rate,10,-3.4,1.4,0.082
+cons_price_idx,26,92.201,94.767,93.576
+cons_conf_idx,26,-50.8,-26.9,-40.503
+euribor3m,316,0.634,5.045,3.621
+nr_employed,11,4963.6,5228.1,5167.036

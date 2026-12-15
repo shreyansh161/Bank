@@ -1,0 +1,10 @@
+rule_check,rows_found
+pdays<999 but previous=0 (should be impossible),0
+poutcome=success but pdays=999,0
+previous>0 but pdays=999 (999 is NOT only never contacted),4110
+poutcome=nonexistent but previous>0,0
+poutcome<>nonexistent but previous=0,0
+campaign < 1,0
+age outside 17-98,0
+duration = 0,4
+duration = 0 and y = yes,0
