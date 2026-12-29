@@ -1,0 +1,6 @@
+deposit_target,actual_campaign_calls,scorecard_calls,random_order_calls,scorecard_saving_vs_actual_%,scorecard_saving_vs_random_%
+60%,21382,9679,15565,54.7,37.8
+70%,22551,13518,18159,40.1,25.6
+80%,23642,17135,20753,27.5,17.4
+90%,24772,21038,23347,15.1,9.9
+95%,25347,23342,24644,7.9,5.3

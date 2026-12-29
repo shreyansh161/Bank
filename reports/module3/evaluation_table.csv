@@ -1,0 +1,11 @@
+strategy,ROC_AUC,PR_AUC,calls_to_80%_deposits,95%_CI_calls,%_of_all_actual_calls,calls_saved_vs_actual_campaign_%,95%_CI_saved_%,calls_saved_vs_random_order_%,deposits_in_top_20%_clients_%,deposits_in_top_30%_clients_%,deposits_per_100_calls
+Scorecard (integer points),0.682,0.454,17135.665,"[16,406, 17,854]",66.054,27.523,"[24.6, 30.4]",17.452,41.925,52.472,14.165
+Scorecard A (data-driven features only),0.591,0.326,19147.797,"[18,504, 19,844]",73.81,19.012,"[16.4, 21.5]",7.759,29.664,41.43,12.676
+"Logistic extended (+month, economy)",0.725,0.417,12404.2,"[11,944, 12,911]",47.815,47.535,"[45.2, 49.9]",40.245,37.673,53.724,19.568
+"Gradient boosting benchmark (+month, economy)",0.681,0.391,15242.2,"[14,699, 15,899]",58.755,35.531,"[33.0, 37.7]",26.573,33.421,48.715,15.924
+K-means segments (ranked by train conversion),0.603,0.298,17441.083,"[17,036, 17,917]",67.231,26.231,"[24.4, 28.0]",15.981,26.236,38.53,13.917
+Rule-based segments (ranked by train conversion),0.664,0.431,17810.908,"[17,404, 18,233]",68.657,24.667,"[23.3, 26.2]",14.199,41.661,49.473,13.628
+Previous-outcome rule only,0.605,0.382,19565.664,"[19,241, 19,889]",75.421,17.245,"[16.2, 18.3]",5.746,35.597,41.859,12.405
+ACTUAL campaign (chronological order),,,23642.8,"[23,250, 24,052]",91.137,0.0,reference,-13.895,20.0,30.0,10.266
+Random order (mean of 300 shuffles),0.5,0.246,20758.444,"[20,390, 21,141]",80.019,12.2,,0.0,20.0,30.0,11.693
+"Oracle (perfect foresight, NOT achievable)",,,3223.6,,12.426,86.365,,84.471,,,75.295

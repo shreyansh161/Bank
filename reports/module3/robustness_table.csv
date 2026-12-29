@@ -1,0 +1,4 @@
+training period,test clients,test_conversion_%,n_features_chosen,test_AUC,actual_campaign_calls_to_target,scorecard_calls_to_target,scorecard_saving_%,random_order_saving_%
+train first 60%,16476,21.0,3,0.632,31640,24081,23.9,13.4
+train first 70%,12357,24.6,4,0.682,23642,17135,27.5,12.2
+train first 80%,8238,30.8,5,0.692,15813,11016,30.3,10.3

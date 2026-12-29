@@ -1,0 +1,17 @@
+feature,category,clients_in_training,training_conversion_%,points
+(base points),all clients,28831,5.57,422
+poutcome,failure,952,5.88,-4
+poutcome,nonexistent  (reference),27829,5.54,0
+poutcome,success,50,14.0,23
+contact,cellular  (reference),15038,6.99,0
+contact,telephone,13793,4.02,-15
+age_band,25-34,9056,6.59,7
+age_band,35-49  (reference),13728,4.84,0
+age_band,50-59,5353,4.91,-4
+age_band,60+,248,17.34,13
+age_band,<25,446,8.74,6
+job_group,admin_technical  (reference),12161,5.65,0
+job_group,management_business,4244,5.87,2
+job_group,manual_service,10369,4.92,-2
+job_group,student_retired,1116,10.22,15
+job_group,unemployed_unknown,941,4.89,-1

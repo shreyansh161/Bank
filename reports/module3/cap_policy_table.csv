@@ -1,0 +1,5 @@
+policy (scorecard order + cap),max_share_of_deposits_reachable_%,calls_to_80%_of_all_deposits,saving_vs_actual_campaign_%
+no cap,100.0,17135,27.5
+cap 5 calls per client,98.1,17000,28.1
+cap 3 calls per client,91.4,17298,26.8
+cap 2 calls per client,79.9,not reachable,
